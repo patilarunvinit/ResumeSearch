@@ -1,0 +1,124 @@
+.container {
+  max-width: 700px;
+  margin: 40px auto;
+  font-family: Arial, sans-serif;
+  background: #f0f5f5;
+  padding: 20px;
+  border-radius: 10px;
+  color: #000;
+}
+
+h2 {
+  text-align: center;
+  color: #004d40;
+}
+
+/* PDF Upload Styling */
+.file-upload-container {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  margin-top: 10px;
+}
+
+.file-upload-container input[type="file"] {
+  display: none;
+}
+
+.upload-btn {
+  width: 100%;
+  text-align: left;
+  padding: 12px 20px;
+  background-color: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.upload-btn:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+.upload-btn:hover:enabled {
+  background-color: #004d40;
+}
+
+/* Textarea */
+textarea {
+  font-family: Arial, sans-serif;
+}
+
+textarea:disabled {
+  background-color: #e0e0e0;
+  cursor: not-allowed;
+}
+
+/* Submit Button */
+.submit-container {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #00796b;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.btn:hover {
+  background: #004d40;
+}
+
+.btn:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+/* Loading Indicator */
+.loading {
+  text-align: center;
+  margin-top: 15px;
+  color: #00796b;
+  font-weight: bold;
+}
+
+/* Job Card */
+.job-card {
+  border: 1px solid #004d40;
+  margin-top: 15px;
+  padding: 15px;
+  border-radius: 5px;
+  background: #e0f2f1;
+}
+
+.job-card h4 {
+  color: #00796b;
+}
+
+.job-card a {
+  color: #004d40;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.job-card a:hover {
+  text-decoration: underline;
+}
+
+/* No Matches */
+.no-matches {
+  background-color: #fff3e0;
+  border: 1px solid #ffccbc;
+  padding: 15px;
+  border-radius: 5px;
+  margin-top: 15px;
+}
